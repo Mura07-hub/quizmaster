@@ -17,3 +17,8 @@ Dieses Repository ist das Semesterprojekt in Konfigurationsmanagement. Es dient 
 ## Weiterentwickeln
 
 Die offenen Aufgaben stehen in [ISSUES.md](ISSUES.md).
+
+## Über dieses Projekt
+
+Dieses Projekt ist ein kleines Quiz für die Konsole, geschrieben in Java.
+Ich bearbeite es im Kurs Konfigurationsmanagement an der FH CAMPUS 02, um den Umgang mit Git und GitHub zu üben.
